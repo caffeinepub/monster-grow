@@ -1,7 +1,7 @@
-import { u as useServices, r as reactExports, a as useWalletBalance, S as STATIC_SERVICES, j as jsxRuntimeExports, L as Layout, B as Badge, W as Wallet, f as formatBalance, C as Card, b as CardHeader, g as getServiceIcon, c as CardTitle, d as CardContent, e as formatPrice, h as Button, i as Label, I as Input, k as Link, l as LoaderCircle, m as ShoppingCart } from "./index-CqT0Bfps.js";
-import { D as Dialog, a as DialogContent, b as DialogHeader, c as DialogTitle, d as DialogFooter } from "./dialog-AyrQWhhs.js";
-import { u as usePlaceOrder } from "./useOrders-BcP8wQUj.js";
-import { C as CircleAlert } from "./circle-alert-CSsYOOtv.js";
+import { u as useServices, r as reactExports, a as useWalletBalance, S as STATIC_SERVICES, j as jsxRuntimeExports, L as Layout, B as Badge, W as Wallet, f as formatBalance, C as Card, b as CardHeader, g as getServiceIcon, c as CardTitle, d as CardContent, e as formatPrice, h as Button, i as Label, I as Input, k as Link, l as LoaderCircle, m as ShoppingCart } from "./index-DfX9u-ab.js";
+import { D as Dialog, a as DialogContent, b as DialogHeader, c as DialogTitle, d as DialogFooter } from "./dialog-D1Zzrn_C.js";
+import { u as usePlaceOrder } from "./useOrders-DkA_as08.js";
+import { C as CircleAlert } from "./circle-alert-B1Bu4X_d.js";
 function OrderDialog({ service, onClose }) {
   const [quantity, setQuantity] = reactExports.useState("100");
   const [instagramUrl, setInstagramUrl] = reactExports.useState("");

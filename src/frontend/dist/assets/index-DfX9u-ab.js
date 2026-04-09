@@ -1,4 +1,4 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/DashboardPage-zR9_mqge.js","assets/useOrders-BcP8wQUj.js","assets/ServicesPage-YFc5i4Kw.js","assets/dialog-AyrQWhhs.js","assets/circle-alert-CSsYOOtv.js","assets/OrdersPage-BbvYt5Gu.js","assets/calendar-DWQv7UqZ.js","assets/AddFundsPage-D9zKSoh1.js","assets/AdminPage-kMePf06Z.js","assets/wallet-minimal-DN2FKDgZ.js","assets/AdminOrdersPage-CKPfya5R.js","assets/chevron-left-BhxJqieT.js","assets/AdminPaymentsPage-DLjHVKaN.js","assets/AdminCreditPage-BSk9e3rG.js"])))=>i.map(i=>d[i]);
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/DashboardPage-B1XkPsAq.js","assets/useOrders-DkA_as08.js","assets/ServicesPage-Ba-bzt8Q.js","assets/dialog-D1Zzrn_C.js","assets/circle-alert-B1Bu4X_d.js","assets/OrdersPage-DKoLV-gA.js","assets/calendar-Bl5PFh7Q.js","assets/AddFundsPage-Dy7D4OsG.js","assets/AdminPage-CwNg0kBm.js","assets/wallet-minimal-CScfETiF.js","assets/AdminOrdersPage-VAQ95vEB.js","assets/chevron-left-CH5biFWs.js","assets/AdminPaymentsPage-DILsGkVn.js","assets/AdminCreditPage-CqIsZzfP.js"])))=>i.map(i=>d[i]);
 var __defProp = Object.defineProperty;
 var __typeError = (msg) => {
   throw TypeError(msg);
@@ -43134,35 +43134,35 @@ function SignupPage() {
   ] });
 }
 const DashboardPage = reactExports.lazy(
-  () => __vitePreload(() => import("./DashboardPage-zR9_mqge.js"), true ? __vite__mapDeps([0,1]) : void 0).then((m2) => ({ default: m2.DashboardPage }))
+  () => __vitePreload(() => import("./DashboardPage-B1XkPsAq.js"), true ? __vite__mapDeps([0,1]) : void 0).then((m2) => ({ default: m2.DashboardPage }))
 );
 const ServicesPage = reactExports.lazy(
-  () => __vitePreload(() => import("./ServicesPage-YFc5i4Kw.js"), true ? __vite__mapDeps([2,3,1,4]) : void 0).then((m2) => ({ default: m2.ServicesPage }))
+  () => __vitePreload(() => import("./ServicesPage-Ba-bzt8Q.js"), true ? __vite__mapDeps([2,3,1,4]) : void 0).then((m2) => ({ default: m2.ServicesPage }))
 );
 const OrdersPage = reactExports.lazy(
-  () => __vitePreload(() => import("./OrdersPage-BbvYt5Gu.js"), true ? __vite__mapDeps([5,1,6]) : void 0).then((m2) => ({ default: m2.OrdersPage }))
+  () => __vitePreload(() => import("./OrdersPage-DKoLV-gA.js"), true ? __vite__mapDeps([5,1,6]) : void 0).then((m2) => ({ default: m2.OrdersPage }))
 );
 const WalletPage = reactExports.lazy(
-  () => __vitePreload(() => import("./WalletPage-Bxox3eDe.js"), true ? [] : void 0).then((m2) => ({ default: m2.WalletPage }))
+  () => __vitePreload(() => import("./WalletPage-WFgJN_aU.js"), true ? [] : void 0).then((m2) => ({ default: m2.WalletPage }))
 );
 const AddFundsPage = reactExports.lazy(
-  () => __vitePreload(() => import("./AddFundsPage-D9zKSoh1.js"), true ? __vite__mapDeps([7,4]) : void 0).then((m2) => ({ default: m2.AddFundsPage }))
+  () => __vitePreload(() => import("./AddFundsPage-Dy7D4OsG.js"), true ? __vite__mapDeps([7,4]) : void 0).then((m2) => ({ default: m2.AddFundsPage }))
 );
 const AdminPage = reactExports.lazy(
-  () => __vitePreload(() => import("./AdminPage-kMePf06Z.js"), true ? __vite__mapDeps([8,1,9]) : void 0).then((m2) => ({ default: m2.AdminPage }))
+  () => __vitePreload(() => import("./AdminPage-CwNg0kBm.js"), true ? __vite__mapDeps([8,1,9]) : void 0).then((m2) => ({ default: m2.AdminPage }))
 );
 const AdminOrdersPage = reactExports.lazy(
-  () => __vitePreload(() => import("./AdminOrdersPage-CKPfya5R.js"), true ? __vite__mapDeps([10,3,1,11,6]) : void 0).then((m2) => ({
+  () => __vitePreload(() => import("./AdminOrdersPage-VAQ95vEB.js"), true ? __vite__mapDeps([10,3,1,11,6]) : void 0).then((m2) => ({
     default: m2.AdminOrdersPage
   }))
 );
 const AdminPaymentsPage = reactExports.lazy(
-  () => __vitePreload(() => import("./AdminPaymentsPage-DLjHVKaN.js"), true ? __vite__mapDeps([12,3,11,6]) : void 0).then((m2) => ({
+  () => __vitePreload(() => import("./AdminPaymentsPage-DILsGkVn.js"), true ? __vite__mapDeps([12,3,11,6]) : void 0).then((m2) => ({
     default: m2.AdminPaymentsPage
   }))
 );
 const AdminCreditPage = reactExports.lazy(
-  () => __vitePreload(() => import("./AdminCreditPage-BSk9e3rG.js"), true ? __vite__mapDeps([13,11,9,4]) : void 0).then((m2) => ({
+  () => __vitePreload(() => import("./AdminCreditPage-CqIsZzfP.js"), true ? __vite__mapDeps([13,11,9,4]) : void 0).then((m2) => ({
     default: m2.AdminCreditPage
   }))
 );

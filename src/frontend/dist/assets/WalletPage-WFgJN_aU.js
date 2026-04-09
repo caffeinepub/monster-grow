@@ -1,4 +1,4 @@
-import { w as createLucideIcon, a as useWalletBalance, j as jsxRuntimeExports, L as Layout, C as Card, d as CardContent, W as Wallet, f as formatBalance, h as Button, k as Link, T as TrendingUp, b as CardHeader, c as CardTitle, B as Badge } from "./index-CqT0Bfps.js";
+import { w as createLucideIcon, a as useWalletBalance, j as jsxRuntimeExports, L as Layout, C as Card, d as CardContent, W as Wallet, f as formatBalance, h as Button, k as Link, T as TrendingUp, b as CardHeader, c as CardTitle, B as Badge } from "./index-DfX9u-ab.js";
 /**
  * @license lucide-react v0.511.0 - ISC
  *

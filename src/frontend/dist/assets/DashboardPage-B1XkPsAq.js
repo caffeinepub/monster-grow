@@ -1,5 +1,5 @@
-import { w as createLucideIcon, j as jsxRuntimeExports, P as ProtectedRoute, x as useAuth, a as useWalletBalance, u as useServices, O as OrderStatus, L as Layout, h as Button, k as Link, Z as Zap, C as Card, d as CardContent, W as Wallet, f as formatBalance, m as ShoppingCart, T as TrendingUp, b as CardHeader, c as CardTitle, B as Badge, A as ArrowRight, S as STATIC_SERVICES, g as getServiceIcon, e as formatPrice } from "./index-CqT0Bfps.js";
-import { a as useMyOrders, g as getOrderStatusColor } from "./useOrders-BcP8wQUj.js";
+import { w as createLucideIcon, j as jsxRuntimeExports, P as ProtectedRoute, x as useAuth, a as useWalletBalance, u as useServices, O as OrderStatus, L as Layout, h as Button, k as Link, Z as Zap, C as Card, d as CardContent, W as Wallet, f as formatBalance, m as ShoppingCart, T as TrendingUp, b as CardHeader, c as CardTitle, B as Badge, A as ArrowRight, S as STATIC_SERVICES, g as getServiceIcon, e as formatPrice } from "./index-DfX9u-ab.js";
+import { a as useMyOrders, g as getOrderStatusColor } from "./useOrders-DkA_as08.js";
 /**
  * @license lucide-react v0.511.0 - ISC
  *

@@ -78,9 +78,12 @@ export default {
         sm: "calc(var(--radius) - 4px)",
       },
       boxShadow: {
-        xs: "0 1px 2px 0 rgba(0,0,0,0.05)",
-        sm: "0 2px 4px 0 rgba(0,0,0,0.08)",
-        elevated: "0 4px 12px 0 rgba(0,0,0,0.12)",
+        xs: "0 1px 2px 0 rgba(0,0,0,0.10)",
+        sm: "0 2px 4px 0 rgba(0,0,0,0.18)",
+        elevated: "0 4px 12px 0 rgba(0,0,0,0.28)",
+        "glow-pink": "0 0 20px oklch(0.68 0.30 345 / 0.3), 0 0 40px oklch(0.68 0.30 345 / 0.1)",
+        "glow-blue": "0 0 20px oklch(0.68 0.28 250 / 0.3), 0 0 40px oklch(0.68 0.28 250 / 0.1)",
+        "subtle": "0 1px 3px 0 rgba(0,0,0,0.20), 0 1px 2px -1px rgba(0,0,0,0.20)",
       },
       keyframes: {
         "accordion-down": {
