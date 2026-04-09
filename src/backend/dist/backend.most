@@ -1,0 +1,89 @@
+// Version: 1.0.0
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type OrderStatus__56036712 = {#delivered; #pending; #processing; #rejected};
+type Order__161123305 =
+  {
+    createdAt : Timestamp__980149596;
+    id : Nat;
+    instagramUrl : Text;
+    quantity : Nat;
+    var rejectionReason : ?Text;
+    serviceId : Nat;
+    var status : OrderStatus__56036712;
+    totalCost : Nat;
+    var updatedAt : Timestamp__980149596;
+    userId : UserId__533568252
+  };
+type Order__337414288 = Order__161123305;
+type PaymentRequest__761979049 =
+  {
+    amount : Nat;
+    createdAt : Timestamp__600497786;
+    id : Nat;
+    var rejectionReason : ?Text;
+    var resolvedAt : ?Timestamp__600497786;
+    var status : PaymentStatus__206959196;
+    userId : UserId__74810557;
+    utrReference : Text
+  };
+type PaymentRequest__846115084 = PaymentRequest__761979049;
+type PaymentStatus__206959196 = {#approved; #pending; #rejected};
+type Role__300349085 = {#admin; #user};
+type Role__717780527 = Role__300349085;
+type ServiceType__390865354 = {#comments; #followers; #likes};
+type Service__418972226 = Service__980514341;
+type Service__980514341 =
+  {
+    id : Nat;
+    var isActive : Bool;
+    minQty : Nat;
+    name : Text;
+    pricePerHundred : Nat;
+    serviceType : ServiceType__390865354
+  };
+type Timestamp__301639476 = Int;
+type Timestamp__600497786 = Timestamp__301639476;
+type Timestamp__778030842 = Timestamp__301639476;
+type Timestamp__980149596 = Timestamp__301639476;
+type UserId__1043627770 = UserId__158757552;
+type UserId__158757552 = Principal;
+type UserId__533568252 = UserId__158757552;
+type UserId__74810557 = UserId__158757552;
+type User__314921034 = User__98118558;
+type User__98118558 =
+  {
+    createdAt : Timestamp__778030842;
+    var email : Text;
+    id : UserId__1043627770;
+    var role : Role__717780527;
+    var walletBalance : Nat
+  };
+actor {
+  stable nextOrderIdRef : {var value : Nat};
+  stable nextPaymentIdRef : {var value : Nat};
+  stable orders :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Order__337414288]];
+      var elementIndex : Nat__490723111
+    };
+  stable paymentRequests :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?PaymentRequest__846115084]];
+      var elementIndex : Nat__490723111
+    };
+  stable services :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Service__418972226]];
+      var elementIndex : Nat__490723111
+    };
+  stable users :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?User__314921034]];
+      var elementIndex : Nat__490723111
+    }
+};

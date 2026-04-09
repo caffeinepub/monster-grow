@@ -1,0 +1,25 @@
+{
+  "overview": "Monster Grow is an Instagram growth service platform where users can buy followers, likes, and comments. Users sign up, fund their wallet via UPI QR code payment, and place orders. An admin panel lets the site owner manage orders and manually credit user wallets.",
+  "features": [
+    "Email signup and login with wallet-based access",
+    "Wallet top-up with UPI QR code and 3-minute payment timer",
+    "Order Instagram followers, likes, and comments at fixed rates",
+    "Minimum 100-unit order enforcement with live price calculation",
+    "Order history and status tracking (Pending/Delivered)",
+    "Admin panel to approve/reject orders and credit user wallets",
+    "Payment request log for admin to approve manual UPI top-ups"
+  ],
+  "category": "productivity",
+  "tags": [
+    "instagram",
+    "social-growth",
+    "followers",
+    "likes",
+    "comments",
+    "wallet",
+    "upi",
+    "admin-panel",
+    "orders"
+  ],
+  "last_updated": "2026-04-09T06:35:06.116Z"
+}

@@ -1,0 +1,109 @@
+type UserProfile = 
+ record {
+   createdAt: Timestamp;
+   email: text;
+   id: UserId;
+   role: Role;
+   walletBalance: nat;
+ };
+type UserId = principal;
+type Timestamp = int;
+type ServiceType = 
+ variant {
+   comments;
+   followers;
+   likes;
+ };
+type ServiceInfo = 
+ record {
+   id: nat;
+   isActive: bool;
+   minQty: nat;
+   name: text;
+   pricePerHundred: nat;
+   serviceType: ServiceType;
+ };
+type Role = 
+ variant {
+   admin;
+   user;
+ };
+type PaymentStatus = 
+ variant {
+   approved;
+   pending;
+   rejected;
+ };
+type PaymentRequestInfo = 
+ record {
+   amount: nat;
+   createdAt: Timestamp;
+   id: nat;
+   rejectionReason: opt text;
+   resolvedAt: opt Timestamp;
+   status: PaymentStatus;
+   userId: UserId;
+   utrReference: text;
+ };
+type OrderStatus = 
+ variant {
+   delivered;
+   pending;
+   processing;
+   rejected;
+ };
+type OrderInfo = 
+ record {
+   createdAt: Timestamp;
+   id: nat;
+   instagramUrl: text;
+   quantity: nat;
+   rejectionReason: opt text;
+   serviceId: nat;
+   status: OrderStatus;
+   totalCost: nat;
+   updatedAt: Timestamp;
+   userId: UserId;
+ };
+service : {
+  adminApprovePayment: (requestId: nat) -> (variant {
+                                              err: text;
+                                              ok;
+                                            });
+  adminCreditWallet: (userId: UserId, amount: nat, reason: text) ->
+   (variant {
+      err: text;
+      ok;
+    });
+  adminListAllOrders: () -> (vec OrderInfo) query;
+  adminListPendingPayments: () -> (vec PaymentRequestInfo) query;
+  adminRejectPayment: (requestId: nat, reason: text) ->
+   (variant {
+      err: text;
+      ok;
+    });
+  adminUpdateOrderStatus: (orderId: nat, newStatus: OrderStatus,
+   rejectionReason: opt text) -> (variant {
+                                    err: text;
+                                    ok;
+                                  });
+  getMyOrders: () -> (vec OrderInfo) query;
+  getMyProfile: () -> (opt UserProfile) query;
+  getUserProfile: (userId: UserId) -> (opt UserProfile) query;
+  getWalletBalance: () -> (opt nat) query;
+  listServices: () -> (vec ServiceInfo) query;
+  placeOrder: (serviceId: nat, quantity: nat, instagramUrl: text) ->
+   (variant {
+      err: text;
+      ok: nat;
+    });
+  register: (email: text) -> (variant {
+                                err: text;
+                                ok;
+                              });
+  submitPaymentRequest: (amount: nat, utrReference: text) ->
+   (variant {
+      err: text;
+      ok: nat;
+    });
+}
